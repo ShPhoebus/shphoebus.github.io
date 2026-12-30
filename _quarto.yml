@@ -1,0 +1,23 @@
+project:
+  type: default
+  output-dir: dist
+  render:
+    - index.qmd
+  resources:
+    - site.css
+    - site.js
+    - figures.js
+    - horizon.png
+format:
+  html:
+    theme: none
+    template: shell.html
+    section-divs: false
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    html-math-method: mathjax
+    code-copy: false
+    highlight-style: none
+    minimal: true
+
