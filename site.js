@@ -130,6 +130,7 @@ function render(reset=true){
  document.title=page==='home'?'Tianyi’s Notes':(p?p.rawTitle:title(page))+' · Tianyi’s Notes';
  $('#main').className='wrap';
  $('#main').innerHTML=p?article(p):page==='home'?home():page==='about'?about():archive(page);
+ if(p?.id==='arc-5kb') mountArc($('#main article'),en);
  $('footer').innerHTML=`<div class="wrap"><a href="#home">Tianyi’s Notes</a> <a href="#all">${title('all')}</a><button aria-label="${L('回到顶部','Back to top')}">${icon('up',17)}</button></div>`;
  $('footer button').onclick=()=>window.scrollTo(0,0);
  if(reset)window.scrollTo(0,0);

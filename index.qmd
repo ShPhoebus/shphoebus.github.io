@@ -3,3 +3,5 @@ title: "Tianyi’s Notes"
 ---
 
 <!-- Publish new entries here with Quarto include shortcodes. -->
+
+{{< include arc-5kb.md >}}

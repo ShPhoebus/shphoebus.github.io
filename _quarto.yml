@@ -8,6 +8,9 @@ project:
     - site.js
     - figures.js
     - horizon.png
+    - arc.js
+    - arc.css
+    - arc-probe.py
 format:
   html:
     theme: none
